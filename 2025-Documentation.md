@@ -1,6 +1,5 @@
-All 2025 code should be documented and explained in this page, file by file.  
-Use the table of contents on the right to move from method to method.  
-When creating sections, please be sure to detail what every (non-commented) method does and feel free to explain why certain methods are commented if necessary.
+This page is the documentation for our 2025 Reefscape robot Coraline.  
+Sections are broken down into categories (Subsystems, Commands, General), then further broken into their files, and finally their individual methods.  
 
 # Subsystems
 ## AlgaeArm.java
