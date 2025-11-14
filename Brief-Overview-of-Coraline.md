@@ -1,5 +1,7 @@
 Welcome to this Overview of our 2025 robot Coraline!
+
 Kickoff Video - https://www.youtube.com/watch?v=YWbxcjlY9JY
+
 Videos of bot - https://drive.google.com/drive/u/3/folders/1jCieV6FW8OkbONYkhZ9UpXA2QA9lvw_w
 
 ## Subsystems
