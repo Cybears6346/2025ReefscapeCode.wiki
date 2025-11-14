@@ -28,9 +28,15 @@ Sets the speed of the wheel based on the value (speed) passed into the method fr
 Gets the position value of the algae wheel motor's encoder. This method is currently unused.
 
 ## Camera.java
-This file is used specifically to initialize a webcamera connected to the roborio.  
+This file is used specifically to initialize a webcamera connected to the roborio.
+The webcamera interface/POV is shown through shuffleboard.
 
 ### Initial()
 Iniitalizes the webcamera and setting the sources of the USB connection
 ### ToggleCamera()
 Controls the direction of the camera sources
+
+## Driving.java
+This file contains all of the necessary components for driving operations for the robot (Turning motors, configuring motors, initalizing, etc.)
+The drive motors uses canIDs 1-4 (Check Constants.java for more informaiton)
+
