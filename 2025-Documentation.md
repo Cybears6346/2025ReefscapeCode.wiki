@@ -2,7 +2,7 @@ All 2025 code should be documented and explained in this page, file by file.
 Use the table of contents on the right to move from method to method.  
 When creating sections, please be sure to detail what every (non-commented) method does and feel free to explain why certain methods are commented if necessary.
 
-# Subroutines
+# Subsystems
 ## AlgaeArm.java
 Controls the robot arm used to knock off algae. Uses a Spark Flex motor with ID 9 and two limit switches (bottom and top) on channels 4 and 5 respectively. Operated by the right joystick of the operator controller.  
   
