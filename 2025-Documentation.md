@@ -43,4 +43,8 @@ The drive motors uses canIDs 1-4 (Check Constants.java for more informaiton)
 
 Lines 38-58 are methods that return certain values.  driveRobotRelative() and resetPose() are purposely empty as they were test methods. getRobotRelativePSeeds() and getPost() were methods inteded for pathplanner, due to time constraints we did not utilize them during our competition March 2025.
 
+Lines 67-105 are not necessary for this years robot.  This chunk of code was intented to test SYSID (A form of calibration) and pathplanner (autonomous pathing) 
+
+Lines 108 - 152 configures the sparkMax motors used for the chassis. 
+
 
