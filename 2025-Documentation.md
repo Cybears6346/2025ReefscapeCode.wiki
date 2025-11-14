@@ -1,5 +1,6 @@
 This page is the documentation for our 2025 Reefscape robot Coraline.  
-Sections are broken down into categories (Subsystems, Commands, General), then further broken into their files, and finally their individual methods.  
+Sections are broken down into categories (Subsystems, Commands, General), then further broken into their files, and finally their individual methods. 
+Be aware that there will be several methods or lines of code that are either empty or commented out.  
 
 # Subsystems
 ## AlgaeArm.java
@@ -39,4 +40,7 @@ Controls the direction of the camera sources
 ## Driving.java
 This file contains all of the necessary components for driving operations for the robot (Turning motors, configuring motors, initalizing, etc.)
 The drive motors uses canIDs 1-4 (Check Constants.java for more informaiton)
+
+Lines 38-58 are methods that return certain values.  driveRobotRelative() and resetPose() are purposely empty as they were test methods. getRobotRelativePSeeds() and getPost() were methods inteded for pathplanner, due to time constraints we did not utilize them during our competition March 2025.
+
 
