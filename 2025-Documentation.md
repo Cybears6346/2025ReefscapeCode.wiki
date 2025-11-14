@@ -27,3 +27,11 @@ Calls the initialize method from SparkConfigure.java
 Sets the speed of the wheel based on the value (speed) passed into the method from Robot.java. The speed value is from 0 to 1.  
 ### getEncoder()  
 Gets the position value of the algae wheel motor's encoder. This method is currently unused.
+
+## Camera.java
+This file is used specifically to initialize a webcamera connected to the roborio.  
+
+### Initial()
+Iniitalizes the webcamera and setting the sources of the USB connection
+### ToggleCamera()
+Controls the direction of the camera sources
