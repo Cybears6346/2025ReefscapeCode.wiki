@@ -1,4 +1,7 @@
 ### Welcome to the 6346 Code documentation wiki for 2025 Reefscape!
+THIS WIKI IS OUTDATED, PLEASE REFER TO THIS GOOGLE DOC FOR ANY DOCUMENTATION
+https://docs.google.com/document/d/1Cgf-tjqrkumvJe-1Rn8NjXCIdruOQ96bOOENCSrXlC4/edit?usp=sharing
+
 Use the sidebar on the right to navigate.   
 
 Documentation created by @TerryY 
